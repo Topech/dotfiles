@@ -61,11 +61,16 @@ set number relativenumber
 highlight LineNr ctermfg=darkgrey
 highlight CursorLineNr ctermfg=white
 
+" terminal keep relative numbers going
+autocmd TermEnter * setlocal number relativenumber
+
 " normal -> relative, insert -> absolute
 :augroup numbertoggle
 :  autocmd!
-:  autocmd BufEnter,FocusGained,InsertLeave * set relativenumber
-:  autocmd BufLeave,FocusLost,InsertEnter   * set norelativenumber
+":  autocmd BufEnter,FocusGained,InsertLeave * set relativenumber
+":  autocmd BufLeave,FocusLost,InsertEnter   * set norelativenumber
+:  autocmd InsertLeave * set relativenumber
+:  autocmd InsertEnter   * set norelativenumber
 :augroup END
 " 
 
