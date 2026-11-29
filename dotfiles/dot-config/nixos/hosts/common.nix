@@ -6,6 +6,7 @@
     ../modules/locale-aus-perth.nix
     ../modules/networking.nix
     ../modules/keyboard.nix
+    ../modules/neovim.nix
   ];
 
   nixpkgs.config.allowUnfree = true;
@@ -25,7 +26,6 @@
     tree-sitter
   ];
 
-  programs.neovim.enable = true;
   programs.zsh.enable = true;
 
   users.defaultUserShell = pkgs.zsh;

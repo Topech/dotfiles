@@ -13,7 +13,7 @@
     ../../modules/wireguard-client.nix
     ../../modules/wol.nix
 
-    ../../modules/build-aarch64-linux.nix
+    ../../modules/remote-build-server
 
     # ../../modules/nvidia/nvidia-geforce-gtx-1650.nix
     ../../modules/amd-radeon/nvtop.nix
